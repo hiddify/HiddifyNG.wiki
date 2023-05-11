@@ -88,6 +88,15 @@ If the `profile-web-page-url` field exists in the response header, the `Open web
 
 If the `support-url` field exists in the response header, the `support` option will be displayed in the profile, allowing the user to jump to the corresponding portal home page
 
+#### moved-permanently-to
+
+If the `moved-permanently-to` field exists in the response header, this will update the subscription url. It is useful when your sublink is blocked or you want to change the domain.
+
+
+#### DNS
+
+If the `DNS` field exists in the response header, and the user did not set his/her own preferred DNS,  the application will use this DNS server. (In the clash profile this setting can be override)
+
 #### Example
 
 ![image](https://user-images.githubusercontent.com/114227601/230938537-db2b697c-fa58-41fb-a2d7-b11f749d5de8.png)
